@@ -1,19 +1,19 @@
 {
-    "version": "0.14.0",
+    "version": "0.14.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/roystondwork-dev/portcheck/releases/download/v0.14.0/portcheck_0.14.0_windows_amd64.zip",
+            "url": "https://github.com/roystondwork-dev/portcheck/releases/download/v0.14.1/portcheck_0.14.1_windows_amd64.zip",
             "bin": [
                 "portcheck.exe"
             ],
-            "hash": "e9f269f3b7a14468a6da1b873a2864f514ff49020035fb3734ecd064d7b202a8"
+            "hash": "88827ffd504cd0e4fe7bd1808e21d96244d586c955e2c32a3203c01924141607"
         },
         "arm64": {
-            "url": "https://github.com/roystondwork-dev/portcheck/releases/download/v0.14.0/portcheck_0.14.0_windows_arm64.zip",
+            "url": "https://github.com/roystondwork-dev/portcheck/releases/download/v0.14.1/portcheck_0.14.1_windows_arm64.zip",
             "bin": [
                 "portcheck.exe"
             ],
-            "hash": "bd9fbe7f1957d2e3cd78810a55814b61aa57951c708fc4e3d416c3fcf84f2fc2"
+            "hash": "9a2dbd80c3c6abea6b4b58d847400f627105e4a39fcdd141756c8ced3bd224c0"
         }
     },
     "homepage": "https://roystondwork-dev.github.io/portcheck/",
